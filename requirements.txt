@@ -1,0 +1,5 @@
+Flask
+SpeechRecognition
+pydub
+textblob
+gunicorn
